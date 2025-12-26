@@ -1,7 +1,7 @@
 ### 1. Environment Setup
 - **1.1 Clone the repo**
 ```
-git clone https://github.com/AkaliKong/MiniOneRec.git
+git clone https://github.com/buaa-wjh/minionerec.git
 cd MiniOneRec
 ```
 - **1.2 Create and activate a conda env**
